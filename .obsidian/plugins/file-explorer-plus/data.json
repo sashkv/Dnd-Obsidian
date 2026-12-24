@@ -80,41 +80,6 @@
         "type": "DIRECTORIES",
         "pattern": "DND/А СГО",
         "patternType": "STRICT"
-      },
-      {
-        "name": "",
-        "active": true,
-        "type": "FILES",
-        "pattern": "DND/СГО/Эльфийская граница ( III Игра )/Последний шанс Трипла (3 игра)/Последний шанс Трипл Кира Канва игры.md",
-        "patternType": "STRICT"
-      },
-      {
-        "name": "",
-        "active": true,
-        "type": "FILES",
-        "pattern": "DND/СГО/Эльфийская граница ( III Игра )/Эльфийский Гарнизон (2 игра)/Канва Эльфийский гарнизон.md",
-        "patternType": "STRICT"
-      },
-      {
-        "name": "",
-        "active": true,
-        "type": "FILES",
-        "pattern": "DND/СГО/Эльфийская граница ( III Игра )/Эльфийский Гарнизон (2 игра)/Итоги игры — Похищение доказательств.md",
-        "patternType": "STRICT"
-      },
-      {
-        "name": "",
-        "active": true,
-        "type": "FILES",
-        "pattern": "DND/СГО/Эльфийская граница ( III Игра )/Дозорный пункт (1 игра)/Канва Дозорный пункт.md",
-        "patternType": "STRICT"
-      },
-      {
-        "name": "",
-        "active": true,
-        "type": "DIRECTORIES",
-        "pattern": "DND/СГО/Эльфийская граница ( III Игра )/Последний шанс Трипла (3 игра)",
-        "patternType": "STRICT"
       }
     ]
   },
