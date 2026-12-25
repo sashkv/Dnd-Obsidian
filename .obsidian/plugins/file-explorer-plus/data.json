@@ -80,6 +80,13 @@
         "type": "DIRECTORIES",
         "pattern": "DND/А СГО",
         "patternType": "STRICT"
+      },
+      {
+        "name": "",
+        "active": true,
+        "type": "FILES",
+        "pattern": "DND/СГО/Эльфийская граница ( III Игра )/Последний шанс Трипла (3 игра)/Последний шанс Трипл Кира Канва игры.md",
+        "patternType": "STRICT"
       }
     ]
   },
